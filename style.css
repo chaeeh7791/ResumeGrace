@@ -1,0 +1,57 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    margin: 0;
+    padding: 0 20px;
+    line-height: 1.5l;
+    letter-spacing: 0.5px;
+}
+
+a[href^="mailto:"] {
+    color: #FFD700; 
+    text-decoration-line: underline;
+    font-weight: bold;      
+}
+
+a[href^="mailto:"]:hover {
+    color: #FFC107; 
+}
+
+header {
+    text-align: center;
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 30px 0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2em;
+    line-height: 2.6rem;
+}
+
+section {
+    background-color: #fff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    letter-spacing: 1px;
+}
+
+h2 {
+    color: #2c3e50;
+    margin-top: 0;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+    line-height: 1.5l;
+}
+
+ul li:hover {
+    color: #2980b9; 
+    margin-top: 0;
+    transition: 0.3s;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}

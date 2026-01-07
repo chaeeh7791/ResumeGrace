@@ -27,8 +27,7 @@ skillsList.innerHTML = skills.map((skill) => `<li>${skill}</li>`).join("");
 const educationContent = document.getElementById("education-content");
 educationContent.innerHTML = `
 <p><strong>Southern Alberta Institute of Technology (SAIT)</strong><br/>
-Diploma – Software Development, May 2025</p>
-`;
+Diploma – Software Development, May 2025</p>`;
 
 // Projects
 const projectsContent = document.getElementById("capstoneProject-content");
@@ -36,8 +35,7 @@ projectsContent.innerHTML = `
 <p><strong>Technology Evaluation – Apache Flink (Pason Use Case)</strong><br/>
 - Evaluated emerging data technologies for business use<br/>
 - Tested system performance, scalability, and reliability<br/>
-- Documented findings and presented results to technical and non-technical stakeholders</p>
-`;
+- Documented findings and presented results to technical and non-technical stakeholders</p>`;
 
 // Work Experience
 const experienceContent = document.getElementById("experience-content");
@@ -57,5 +55,4 @@ volunteerContent.innerHTML = `
 <p><strong>Volunteer – Piano Accompanist, Calgary Central Full Gospel Church (Jan 2023 – Present)</strong><br/>
 - Provide live accompaniment for weekly services and events, ensuring accurate timing and coordination<br/>
 - Maintain schedules and organize musical arrangements<br/>
-- Collaborate with team members to support smooth program execution</p>
-`;
+- Collaborate with team members to support smooth program execution</p>`;

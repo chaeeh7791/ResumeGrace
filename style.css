@@ -48,6 +48,40 @@ h2 {
     line-height: 1.5l;
 }
 
+.resume-header {
+    position: relative;
+    background-color: #2c3e50;
+    padding: 30px 40px;
+    color: white;
+}
+
+.header-left h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.header-left p {
+    margin-top: 8px;
+}
+
+.header-right {
+    position: absolute;
+    right: 40px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.linkedin-icon {
+    color: #ffffff;
+    margin-left: 20px;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.linkedin-icon:hover {
+    color: #0a66c2; 
+    transform: scale(1.1);
+}
+
 ul li:hover {
     color: #2980b9; 
     margin-top: 0;
